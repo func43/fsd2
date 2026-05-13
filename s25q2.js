@@ -1,5 +1,4 @@
 
-
 const EventEmitter = require('events');
 
 // Create an event emitter instance

@@ -4,7 +4,7 @@ var app = angular.module("mscApp", ["ngRoute"]);
 app.config(function($routeProvider) {
     $routeProvider
         .when("/os", {
-            templateUrl: "partials/os.html"
+            templateUrl: "partials/s17q1_1.html"
         })
         .when("/dbms", {
             templateUrl: "partials/dbms.html"
